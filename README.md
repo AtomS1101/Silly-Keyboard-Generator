@@ -17,7 +17,7 @@ pip install regex pillow
 
 ## Examples
 
-Here are some keyboards generated with this tool。
+Here are some keyboards generated with this tool.
 
 ### Huh? Keyboard
 
