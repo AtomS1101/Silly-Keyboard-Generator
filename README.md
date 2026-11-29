@@ -6,11 +6,10 @@ Supports both **light and dark themes**, so your silly keyboards can look good i
 
 ## Requirements
 
+- macOS (or equivalent fonts: `Apple Color Emoji` and `SF Pro`)
 - Python
 - [`regex`](https://pypi.org/project/regex/)
 - [`Pillow`](https://pypi.org/project/pillow/)
-
-Install the required packages:
 
 ```bash
 pip install regex pillow
