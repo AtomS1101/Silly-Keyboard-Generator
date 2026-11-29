@@ -4,7 +4,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 class Cfg:
 	char = "?"
-	thema = "dark"
+	thema = "light"
 	systemFont = "/Library/Fonts/SF-Pro.ttf"
 	emojiFont  = "/System/Library/Fonts/Apple Color Emoji.ttc"
 
