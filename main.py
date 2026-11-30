@@ -14,7 +14,7 @@ def draw(image: Image.Image):
 	color = "#000000" if Cfg.keyboard_theme == "light" else "#FFFFFF"
 	paleColor = "#494949" if Cfg.keyboard_theme == "light" else "#A4A4A4"
 	offsetY = 10 if isEmoji else 0
-	if isEmoji:	font = ImageFont.truetype(Cfg.emojiFont, 64)  # Only 160px is selectable
+	if isEmoji:	font = ImageFont.truetype(Cfg.emojiFont,  64)  # Only 64px is selectable
 	else:       font = ImageFont.truetype(Cfg.systemFont, 70)
 	crd = [((67, 220), 10), ((125, 385), 9), ((240, 545), 7)]
 	draw = ImageDraw.Draw(image)
