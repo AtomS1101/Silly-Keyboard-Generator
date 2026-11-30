@@ -3,8 +3,8 @@ from PIL import Image, ImageDraw, ImageFont
 
 
 class Cfg:
-	char = "?"
-	keyboard_theme = "dark"
+	char = "👍"
+	keyboard_theme = "light"
 	use_prediction_bar = True
 	systemFont = "/Library/Fonts/SF-Pro.ttf"
 	emojiFont  = "/System/Library/Fonts/Apple Color Emoji.ttc"
@@ -23,9 +23,10 @@ def draw(image: Image.Image):
 			crd = (row[0][0] + n * 115, row[0][1] + offsetY)
 			draw.text(crd, Cfg.char, fill=color, font=font, anchor="mm", embedded_color=True)
 	if not Cfg.use_prediction_bar: return
+	count = [3, 1, 2]
 	for n in range(3): # Prediction
 		crd = (340 + n * 325, 80 + offsetY)
-		draw.text(crd, Cfg.char, fill=paleColor, font=font, anchor="mm", embedded_color=True)
+		draw.text(crd, Cfg.char * count[n], fill=paleColor, font=font, anchor="mm", embedded_color=True)
 
 if __name__ == "__main__":
 	image = Image.open(
